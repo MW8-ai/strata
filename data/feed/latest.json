@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-09T14:53:45.152Z",
+  "generated_at": "2026-11-16T14:29:58.982Z",
   "items": [
+    {
+      "source_id": "arxiv-memory",
+      "title": "Discovering Effective Agent Memory Designs through Program Evolution",
+      "url": "https://arxiv.org/abs/2611.17068v1",
+      "published": "2026-11-12T16:42:04.000Z"
+    },
+    {
+      "source_id": "microsoft-research",
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "published": "2026-11-10T20:52:56.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Coding Agent Memory Post-Training II: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2611.14009v2",
+      "published": "2026-11-10T12:49:24.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "BioMem: Agentic Memory for Biomedical LLM Agents",
+      "url": "https://arxiv.org/abs/2611.13426v1",
+      "published": "2026-11-10T01:09:11.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "MIRIX-2.0: Multi-Agent Memory System",
+      "url": "https://arxiv.org/abs/2611.12068v1",
+      "published": "2026-11-09T08:43:21.000Z"
+    },
+    {
+      "source_id": "openai-news",
+      "title": "CodeRabbit scales agentic software development and ships 20x more",
+      "url": "https://openai.com/index/coderabbit-codex-daybreak",
+      "published": "2026-11-09T08:00:00.000Z"
+    },
     {
       "source_id": "arxiv-memory",
       "title": "MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory",
@@ -288,6 +324,12 @@
       "title": "FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and agents",
       "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
       "published": "2026-09-29T06:30:00.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Memory Consolidation Flattens the Temporal Shape of User Facts",
+      "url": "https://arxiv.org/abs/2609.36457v2",
+      "published": "2026-09-29T01:19:06.000Z"
     },
     {
       "source_id": "arxiv-memory",
@@ -1011,6 +1053,12 @@
     },
     {
       "source_id": "openai-news",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "published": "2026-04-22T10:00:00.000Z"
+    },
+    {
+      "source_id": "openai-news",
       "title": "Workspace agents",
       "url": "https://openai.com/academy/workspace-agents",
       "published": "2026-04-22T10:00:00.000Z"
@@ -1019,12 +1067,6 @@
       "source_id": "openai-news",
       "title": "Introducing workspace agents in ChatGPT",
       "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
-      "published": "2026-04-22T10:00:00.000Z"
-    },
-    {
-      "source_id": "openai-news",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
@@ -1313,37 +1355,37 @@
   "health": {
     "openai-news": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-09T14:53:42.867Z",
+      "last_ok": "2026-11-16T14:29:56.829Z",
       "last_error": null,
-      "last_count": 76
+      "last_count": 77
     },
     "google-ai-blog": {
-      "consecutive_empty": 8,
-      "last_ok": "2026-11-09T14:53:43.198Z",
+      "consecutive_empty": 9,
+      "last_ok": "2026-11-16T14:29:57.075Z",
       "last_error": null,
       "last_count": 0
     },
     "deepmind-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-09T14:53:43.443Z",
+      "last_ok": "2026-11-16T14:29:57.123Z",
       "last_error": null,
       "last_count": 7
     },
     "microsoft-research": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-09T14:53:44.378Z",
+      "last_ok": "2026-11-16T14:29:58.155Z",
       "last_error": null,
       "last_count": 2
     },
     "azure-ai-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-09T14:53:44.641Z",
+      "last_ok": "2026-11-16T14:29:58.187Z",
       "last_error": null,
       "last_count": 2
     },
     "arxiv-memory": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-09T14:53:45.144Z",
+      "last_ok": "2026-11-16T14:29:58.977Z",
       "last_error": null,
       "last_count": 37
     }
