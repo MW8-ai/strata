@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-11-16T14:29:58.982Z",
+  "generated_at": "2026-11-23T17:04:00.510Z",
   "items": [
+    {
+      "source_id": "deepmind-blog",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published": "2026-11-23T16:59:40.000Z"
+    },
+    {
+      "source_id": "google-ai-blog",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "published": "2026-11-19T18:00:00.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents",
+      "url": "https://arxiv.org/abs/2611.25123v1",
+      "published": "2026-11-18T20:02:57.000Z"
+    },
+    {
+      "source_id": "google-ai-blog",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "published": "2026-11-18T17:00:00.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Surfacing Disagreement Beats Resolving It: A Gated Ablation Study of Provenance-Weighted Memory for Multi-Agent Debate",
+      "url": "https://arxiv.org/abs/2611.22461v1",
+      "published": "2026-11-17T09:23:13.000Z"
+    },
+    {
+      "source_id": "microsoft-research",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "published": "2026-11-16T17:01:35.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Instant Weight-Space Consolidation for Long-Term Memory in LLMs",
+      "url": "https://arxiv.org/abs/2611.20759v1",
+      "published": "2026-11-16T09:09:55.000Z"
+    },
+    {
+      "source_id": "openai-news",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "published": "2026-11-16T06:00:00.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+      "url": "https://arxiv.org/abs/2611.20144v1",
+      "published": "2026-11-15T17:26:34.000Z"
+    },
     {
       "source_id": "arxiv-memory",
       "title": "Discovering Effective Agent Memory Designs through Program Evolution",
@@ -1053,14 +1107,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "title": "Workspace agents",
+      "url": "https://openai.com/academy/workspace-agents",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "Workspace agents",
-      "url": "https://openai.com/academy/workspace-agents",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
@@ -1227,14 +1281,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "ChatGPT agent System Card",
-      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "title": "Introducing ChatGPT agent",
+      "url": "https://openai.com/index/introducing-chatgpt-agent",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "Introducing ChatGPT agent",
-      "url": "https://openai.com/index/introducing-chatgpt-agent",
+      "title": "ChatGPT agent System Card",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
@@ -1355,39 +1409,39 @@
   "health": {
     "openai-news": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-16T14:29:56.829Z",
+      "last_ok": "2026-11-23T17:03:58.235Z",
       "last_error": null,
-      "last_count": 77
+      "last_count": 78
     },
     "google-ai-blog": {
-      "consecutive_empty": 9,
-      "last_ok": "2026-11-16T14:29:57.075Z",
-      "last_error": null,
-      "last_count": 0
-    },
-    "deepmind-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-16T14:29:57.123Z",
-      "last_error": null,
-      "last_count": 7
-    },
-    "microsoft-research": {
-      "consecutive_empty": 0,
-      "last_ok": "2026-11-16T14:29:58.155Z",
+      "last_ok": "2026-11-23T17:03:58.497Z",
       "last_error": null,
       "last_count": 2
     },
+    "deepmind-blog": {
+      "consecutive_empty": 0,
+      "last_ok": "2026-11-23T17:03:59.047Z",
+      "last_error": null,
+      "last_count": 8
+    },
+    "microsoft-research": {
+      "consecutive_empty": 0,
+      "last_ok": "2026-11-23T17:03:59.806Z",
+      "last_error": null,
+      "last_count": 3
+    },
     "azure-ai-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-16T14:29:58.187Z",
+      "last_ok": "2026-11-23T17:04:00.003Z",
       "last_error": null,
       "last_count": 2
     },
     "arxiv-memory": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-16T14:29:58.977Z",
+      "last_ok": "2026-11-23T17:04:00.501Z",
       "last_error": null,
-      "last_count": 37
+      "last_count": 36
     }
   }
 }
