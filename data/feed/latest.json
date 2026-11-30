@@ -1,11 +1,29 @@
 {
-  "generated_at": "2026-11-23T17:04:00.510Z",
+  "generated_at": "2026-11-30T18:01:15.504Z",
   "items": [
+    {
+      "source_id": "deepmind-blog",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "published": "2026-11-24T13:07:53.000Z"
+    },
+    {
+      "source_id": "openai-news",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "published": "2026-11-24T00:00:00.000Z"
+    },
     {
       "source_id": "deepmind-blog",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "published": "2026-11-23T16:59:40.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "Grounding Collaborative Agents in Group Cognition",
+      "url": "https://arxiv.org/abs/2611.29036v1",
+      "published": "2026-11-21T20:54:55.000Z"
     },
     {
       "source_id": "google-ai-blog",
@@ -24,6 +42,30 @@
       "title": "The Gemini app is now available on lower-memory Android devices.",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
       "published": "2026-11-18T17:00:00.000Z"
+    },
+    {
+      "source_id": "azure-ai-blog",
+      "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+      "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+      "published": "2026-11-17T18:35:00.000Z"
+    },
+    {
+      "source_id": "azure-ai-blog",
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+      "published": "2026-11-17T18:35:00.000Z"
+    },
+    {
+      "source_id": "azure-ai-blog",
+      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+      "published": "2026-11-17T18:20:00.000Z"
+    },
+    {
+      "source_id": "azure-ai-blog",
+      "title": "Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+      "published": "2026-11-17T18:05:00.000Z"
     },
     {
       "source_id": "arxiv-memory",
@@ -1113,14 +1155,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "title": "Introducing workspace agents in ChatGPT",
+      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "Introducing workspace agents in ChatGPT",
-      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
@@ -1281,14 +1323,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "Introducing ChatGPT agent",
-      "url": "https://openai.com/index/introducing-chatgpt-agent",
+      "title": "ChatGPT agent System Card",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "ChatGPT agent System Card",
-      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "title": "Introducing ChatGPT agent",
+      "url": "https://openai.com/index/introducing-chatgpt-agent",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
@@ -1409,37 +1451,37 @@
   "health": {
     "openai-news": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:03:58.235Z",
+      "last_ok": "2026-11-30T18:01:13.448Z",
       "last_error": null,
-      "last_count": 78
+      "last_count": 79
     },
     "google-ai-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:03:58.497Z",
+      "last_ok": "2026-11-30T18:01:13.918Z",
       "last_error": null,
       "last_count": 2
     },
     "deepmind-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:03:59.047Z",
+      "last_ok": "2026-11-30T18:01:14.117Z",
       "last_error": null,
-      "last_count": 8
+      "last_count": 9
     },
     "microsoft-research": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:03:59.806Z",
+      "last_ok": "2026-11-30T18:01:14.663Z",
       "last_error": null,
       "last_count": 3
     },
     "azure-ai-blog": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:04:00.003Z",
+      "last_ok": "2026-11-30T18:01:14.924Z",
       "last_error": null,
-      "last_count": 2
+      "last_count": 5
     },
     "arxiv-memory": {
       "consecutive_empty": 0,
-      "last_ok": "2026-11-23T17:04:00.501Z",
+      "last_ok": "2026-11-30T18:01:15.497Z",
       "last_error": null,
       "last_count": 36
     }
