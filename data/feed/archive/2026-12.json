@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-07T18:07:30.142Z",
+  "generated_at": "2026-12-15T00:09:16.512Z",
   "items": [
+    {
+      "source_id": "arxiv-memory",
+      "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+      "url": "https://arxiv.org/abs/2612.18217v1",
+      "published": "2026-12-11T09:27:28.000Z"
+    },
+    {
+      "source_id": "google-ai-blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09T22:30:00.000Z"
+    },
+    {
+      "source_id": "azure-ai-blog",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "published": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "url": "https://arxiv.org/abs/2612.11982v1",
+      "published": "2026-12-07T19:37:20.000Z"
+    },
     {
       "source_id": "arxiv-memory",
       "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
@@ -192,6 +216,12 @@
       "title": "Agentic cheminformatics with Google Antigravity",
       "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
       "published": "2026-11-03T17:01:49.000Z"
+    },
+    {
+      "source_id": "arxiv-memory",
+      "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+      "url": "https://arxiv.org/abs/2611.03868v2",
+      "published": "2026-11-02T19:39:06.000Z"
     },
     {
       "source_id": "arxiv-memory",
@@ -1173,14 +1203,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
-      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+      "title": "Introducing workspace agents in ChatGPT",
+      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "Introducing workspace agents in ChatGPT",
-      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
+      "title": "Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
       "published": "2026-04-22T10:00:00.000Z"
     },
     {
@@ -1347,14 +1377,14 @@
     },
     {
       "source_id": "openai-news",
-      "title": "ChatGPT agent System Card",
-      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "title": "Introducing ChatGPT agent",
+      "url": "https://openai.com/index/introducing-chatgpt-agent",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
       "source_id": "openai-news",
-      "title": "Introducing ChatGPT agent",
-      "url": "https://openai.com/index/introducing-chatgpt-agent",
+      "title": "ChatGPT agent System Card",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
       "published": "2025-07-17T10:00:00.000Z"
     },
     {
